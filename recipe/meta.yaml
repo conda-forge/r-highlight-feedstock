@@ -3,7 +3,7 @@
 
 package:
   name: r-highlight
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1a3a110f0b7809f42fba543c7264421ddec3c8b9f576dcf21df9fe97df307b6e
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
